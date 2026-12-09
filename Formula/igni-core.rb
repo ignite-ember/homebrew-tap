@@ -7,6 +7,9 @@ class IgniCore < Formula
   sha256 "92921412d02ff30fb2a934d4460882b9b5dd13d33ae0d75307e30b8665434269"
   license "Apache-2.0"
 
+  # This tap is retired. The formula stopped at igni-core 1.0.4 (2026-11-15) and is not updated any more.
+  disable! date: "2026-12-09", because: "this tap is retired: install igni-core with `uv tool install igni-core` or `pip install igni-core`"
+
   depends_on "git"
   depends_on "python@3.12"
   depends_on "ripgrep"
